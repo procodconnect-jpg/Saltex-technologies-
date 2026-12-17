@@ -1,0 +1,705 @@
+body {
+    background-color: #0B1020;
+    color: #F4F7FB;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #20C9E8;
+}
+
+.heading {
+    color: #7952F6;
+}
+
+#services {
+    color: #2878F0;
+}
+* {
+    box-sizing: border-box;
+}
+
+.company-card {
+    width: 90%;
+    padding: 25px;
+    margin: 30px auto;
+    border: 2px solid #2878F0;
+    border-radius: 15px;
+    background-color: #111A30;
+}
+
+.company-card h2 {
+    color: #20C9E8;
+}
+
+.company-card p {
+    color: #F4F7FB;
+}
+/* SALTEX NAVIGATION BAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: #111A30;
+    border-bottom: 1px solid #263451;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar .logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #20C9E8;
+    letter-spacing: 2px;
+}
+
+.navbar .logo span {
+    color: #7952F6;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #20C9E8;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+}
+/* SALTEX HERO SECTION */
+
+.company-card {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 60px 45px;
+    background: linear-gradient(
+        135deg,
+        #111A30,
+        #171D3B
+    );
+    border: 1px solid #263451;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+/* MAIN HEADING */
+
+.company-card h2 {
+    color: #20C9E8;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+/* PARAGRAPHS */
+
+.company-card p {
+    color: #E0E6F0;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+/* SECTION HEADINGS */
+
+.company-card h2:not(:first-child) {
+    margin-top: 45px;
+}
+
+/* BUTTON */
+
+.company-card button {
+    background: linear-gradient(
+        90deg,
+        #7952F6,
+        #20C9E8
+    );
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.company-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(32,201,232,0.3);
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+
+    .company-card {
+        margin: 30px 15px;
+        padding: 30px 20px;
+    }
+
+    .company-card h2 {
+        font-size: 28px;
+    }
+
+    .company-card p {
+        font-size: 16px;
+    }
+
+}
+/* TECHNOLOGY DIVISIONS */
+
+.divisions {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: #20C9E8;
+    font-size: 32px;
+}
+
+.section-heading p {
+    color: #E0E6F0;
+    font-size: 17px;
+}
+
+.division-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.division-card {
+    background: #111A30;
+    border: 1px solid #263451;
+    border-radius: 15px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.division-card:hover {
+    transform: translateY(-6px);
+    border-color: #20C9E8;
+}
+
+.division-card h3 {
+    color: #20C9E8;
+    font-size: 22px;
+}
+
+.division-card p {
+    color: #E0E6F0;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .division-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* SALTEX TECHNOLOGY DIVISIONS */
+
+.divisions {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: #20C9E8;
+    font-size: 32px;
+}
+
+.section-heading p {
+    color: #E0E6F0;
+    font-size: 17px;
+}
+
+.division-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.division-card {
+    background: #111A30;
+    border: 1px solid #263451;
+    border-radius: 15px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.division-card:hover {
+    transform: translateY(-6px);
+    border-color: #20C9E8;
+}
+
+.division-card h3 {
+    color: #20C9E8;
+    font-size: 22px;
+}
+
+.division-card p {
+    color: #E0E6F0;
+    line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .division-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* ABOUT SALTEX */
+
+.about {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 50px 20px;
+}
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-heading h2 {
+    color: #20C9E8;
+    font-size: 36px;
+}
+
+.about-heading p {
+    color: #E0E6F0;
+    font-size: 18px;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.about-card {
+    background: #111A30;
+    border: 1px solid #263451;
+    border-radius: 15px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    border-color: #20C9E8;
+    transform: translateY(-5px);
+}
+
+.about-card h3 {
+    color: #20C9E8;
+    font-size: 23px;
+}
+
+.about-card p {
+    color: #E0E6F0;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+}
+/* SALTEX PRODUCTS */
+
+.products {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 50px 20px;
+}
+
+.products-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.products-heading h2 {
+    color: #20C9E8;
+    font-size: 34px;
+}
+
+.products-heading p {
+    color: #E0E6F0;
+    font-size: 18px;
+}
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: #111A30;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #263451;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    border-color: #20C9E8;
+}
+
+.product-label {
+    color: #20C9E8;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.product-card h3 {
+    color: white;
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+.product-card p {
+    color: #E0E6F0;
+    line-height: 1.8;
+}
+
+.product-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #20C9E8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.product-link:hover {
+    color: #7952F6;
+}
+
+@media (max-width: 600px) {
+    .products-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* SALTEX PROJECT PORTFOLIO */
+
+.projects {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 50px 20px;
+}
+
+.projects-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.projects-heading h2 {
+    color: #20C9E8;
+    font-size: 35px;
+}
+
+.projects-heading p {
+    color: #E0E6F0;
+    font-size: 18px;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: linear-gradient(
+        145deg,
+        #111A30,
+        #171D3B
+    );
+
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid #263451;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: #20C9E8;
+}
+
+.project-number {
+    color: #7952F6;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.project-card h3 {
+    color: #20C9E8;
+    font-size: 24px;
+}
+
+.project-card p {
+    color: #E0E6F0;
+    line-height: 1.8;
+}
+
+.project-status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    background: #202B48;
+    color: #20C9E8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* SALTEX LEADERSHIP */
+
+.leadership {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 50px 20px;
+}
+
+.leadership-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.leadership-heading h2 {
+    color: #20C9E8;
+    font-size: 35px;
+}
+
+.leadership-heading p {
+    color: #E0E6F0;
+    font-size: 18px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+}
+
+.team-card {
+    background: #111A30;
+    border: 1px solid #263451;
+    border-radius: 18px;
+    padding: 40px;
+    max-width: 450px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-6px);
+    border-color: #20C9E8;
+}
+
+.team-avatar {
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        135deg,
+        #7952F6,
+        #20C9E8
+    );
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.team-card h3 {
+    color: #20C9E8;
+    font-size: 24px;
+    margin-top: 25px;
+}
+
+.team-role {
+    color: #7952F6;
+    font-weight: bold;
+}
+
+.team-description {
+    color: #E0E6F0;
+    line-height: 1.8;
+}
+/* SALTEX CONTACT */
+
+.contact {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 50px 20px;
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.contact-heading h2 {
+    color: #20C9E8;
+    font-size: 36px;
+}
+
+.contact-heading p {
+    color: #E0E6F0;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.contact-info,
+.contact-form {
+    background: #111A30;
+    border: 1px solid #263451;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.contact-info h3 {
+    color: #20C9E8;
+}
+
+.contact-info p {
+    color: #E0E6F0;
+    line-height: 1.8;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 14px;
+    background: #0B1020;
+    border: 1px solid #263451;
+    border-radius: 7px;
+    color: white;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contact-form button {
+    background: linear-gradient(90deg, #7952F6, #20C9E8);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+#formMessage {
+    color: #20C9E8;
+}
+
+@media (max-width: 600px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* SALTEX FOOTER */
+
+.footer {
+    background: #111A30;
+    border-top: 1px solid #263451;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.footer h2 {
+    color: #20C9E8;
+    letter-spacing: 3px;
+}
+
+.footer h2 span {
+    color: #7952F6;
+}
+
+.footer p {
+    color: #E0E6F0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #20C9E8;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 30px;
+}
